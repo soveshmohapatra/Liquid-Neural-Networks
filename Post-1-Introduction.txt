@@ -1,0 +1,28 @@
+It’s time to rethink time-series and continuous data modelling. 🌊
+
+For years, we’ve relied on Recurrent Neural Networks (RNNs) and Long Short-Term Memory models (LSTMs). They process data in discrete, fixed steps. But the real world isn't discrete—it's continuous, noisy, and constantly adapting.
+
+What if a neural network's equations weren't just fixed weights, but continuous differential equations that actively change their underlying structure depending on the incoming data?
+
+Enter Liquid Neural Networks (LNNs). 🚀
+
+Inspired by the neural structure of the wireworm C. elegans, LNNs are fundamentally different from standard models:
+✅ Extreme Parameter Efficiency (achieving top performance with fractions of the parameters).
+✅ Out-of-Distribution Robustness (they adapt to noise better than standard models).
+✅ Continuous-Time Processing (they don't assume data arrives at perfectly regular intervals).
+
+As someone fascinated by the mathematical architecture of Deep Learning, I want to explore how these continuous models actually work on digital discrete hardware.
+
+So, I’m launching a new 3-part "Build in Public" mini-series deconstructing Liquid Neural Networks (specifically, the Liquid Time-Constant architecture) from theory to code:
+
+1️⃣ Part 1 (Today): The fundamental math (Neural ODEs and Liquid Time-Constants)
+2️⃣ Part 2: Writing a continuous-time LNN layer in pure PyTorch
+3️⃣ Part 3: Benchmarking LNNs vs LSTMs on noisy time-series tasks
+
+I’ll be sharing the intuition, the PyTorch implementation, and the performance trade-offs.
+
+If you're an AI engineer, researcher, or just someone who loves getting under the hood of neural architectures—follow along.
+
+Drop a "👋" in the comments if you want me to tag you when the PyTorch code drops in Part 2!
+
+#DeepLearning #MachineLearning #ArtificialIntelligence #PyTorch #NeuralNetworks #LNN #LiquidNeuralNetworks #BuildInPublic

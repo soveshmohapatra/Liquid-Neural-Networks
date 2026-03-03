@@ -1,0 +1,25 @@
+Part 2 of the Liquid Neural Networks Series: The PyTorch Drop! 💻🌊
+
+In Part 1, we explored the continuous-time mathematics behind Liquid Time-Constant (LTC) networks. We saw how they differ from standard discrete RNNs and LSTMs by defining the hidden state evolution as a system of differential equations constrained by dynamic time constants.
+
+But how do you take continuous differential mathematics and force it to run on a standard digital computer?
+
+Today, we build it. 
+
+I’ve written a minimal, educational Liquid Time-Constant (LTC) layer completely from scratch in pure PyTorch.
+
+🔍 What’s inside `lnn_layer.py`:
+- Translating continuous ODE mathematics into a discrete Euler solver step.
+- Implementing the dynamic, state-dependent time-constant equations that give the network its "liquid" adaptability.
+- A clean, commented PyTorch module that you can plug directly into your sequence tasks.
+
+Instead of a massive, fixed weight matrix, this layer actively modulates its own fundamental time-scale based on the specific sequence of data it receives.
+
+Check out the full breakdown and the PyTorch implementation on my blog: [Link to Blog]
+Or grab the code directly from the GitHub repository: [Link to Repo]
+
+In Part 3 (coming next), we will put this custom Liquid layer head-to-head against an industry-standard LSTM on a chaotic, noisy time-series prediction task to prove its parameter efficiency.
+
+Drop a comment with your thoughts on Neural ODEs vs standard RNNs!
+
+#DeepLearning #MachineLearning #ArtificialIntelligence #PyTorch #NeuralNetworks #LNN #LiquidNeuralNetworks #BuildInPublic
