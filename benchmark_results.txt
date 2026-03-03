@@ -1,6 +1,0 @@
-LSTM Parameters: 1233
-LNN Parameters: 105
-Final LSTM Train Loss: 0.0007
-Final LSTM Test Loss: 0.0047
-Final LNN Train Loss: 0.0179
-Final LNN Test Loss: 0.0204

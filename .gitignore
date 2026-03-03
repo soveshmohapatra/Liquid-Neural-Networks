@@ -16,4 +16,6 @@ venv/
 *.fls
 *.fdb_latexmk
 *.synctex.gz
+*.tex
+*.txt
 .DS_Store
